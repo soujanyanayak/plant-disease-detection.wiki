@@ -19,17 +19,13 @@ screenshot 1.4 = Eclipse running the application - show screenshot of it running
 
 Section 2 Code Description
 1. app/src/main/AndroidManifest.xml - configure the required permissions
-2. app/src/main/AndroidManifest.xml - configure the required permissions
-3. app/src/main/Assets
-4. app/src/main/res/layout/activity_main.xml
+2. app/src/main/Assets - tflite models are stored here. There are multiple tfilte models, saved after training for various epochs.
+4. app/src/main/res/layout/activity_main.xml - User interface code of the android application is developed here
 5. app/src/main/java/org/tensorflow/codelabs/objectdetection/MainActivity.kt - this file contains all the code to capture image, and process the results.
 getCapturedImage() - Captures the image from the camera
 runObjectDetection() - Process image via two object detectors i.e. one detector returns results for disease and another for leaf_results.
 drawDetectionResult() - Draws bounding box on the image. Additionally it also calculates total area of leaf bounding boxes and diseases.
 ![image](https://user-images.githubusercontent.com/24238837/204212480-68b18dc0-d312-42de-b810-57e2e2b1200f.png)
-
-
-
 
 Section 3 Testing:
  here you give screen shots of you running the various stages of the program as detailed here: 
