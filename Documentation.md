@@ -7,26 +7,28 @@ Section 1 Execution Instructions:
 
 1. Clone the repository from development branch https://github.com/soujanyanayak/plant-disease-detection/tree/development or download the files.
 ![image](https://user-images.githubusercontent.com/24238837/204208467-58434e48-1f42-486b-9bcc-fed3f20ecc2f.png)
-> screenshot 1.2 = directory view of "temp" directory you unzipped file to showing the unziped files and directory structures._
+_screenshot 1.2 = directory view of "temp" directory you unzipped file to showing the unziped files and directory structures._
 
 2. Launch the project in Android Studio from the main folder which consists of build.gradle file. This project is built based on project of [tflite-object-detection-android](https://developers.google.com/codelabs/tflite-object-detection-android#7).
 ![image](https://user-images.githubusercontent.com/24238837/204208734-c5957f10-ab76-4ed1-b2da-f77836341af2.png)
+_screenshot 1.3 = Eclipse running where you have opened up project file in "temp" directory._
 
 3. Connect android phone and execute on the android device.
 
-FIGURE HERE
-screenshot 1.2 = directory view of "temp" directory you unzipped file to showing the unziped files and directory structures.
-
-
-FIGURE HERE
-screenshot 1.3 = Eclipse running where you have opened up project file in "temp" directory.
-
-FIGURE HERE
 screenshot 1.4 = Eclipse running the application - show screenshot of it running. If I must do something beyond simply hitting the "run" button, you need to give screenshots and step by step instructions. 
 
+Section 2 Code Description
+1. app/src/main/AndroidManifest.xml - configure the required permissions
+2. app/src/main/AndroidManifest.xml - configure the required permissions
+3. app/src/main/Assets
+4. app/src/main/res/layout/activity_main.xml
+5. app/src/main/java/org/tensorflow/codelabs/objectdetection/MainActivity.kt - this file contains all the code to capture image, and process the results.
+getCapturedImage() - Captures the image from the camera
+runObjectDetection() - Process image via two object detectors i.e. one detector returns results for disease and another for leaf_results.
+drawDetectionResult() - Draws bounding box on the image. Additionally it also calculates total area of leaf bounding boxes and diseases.
+![image](https://user-images.githubusercontent.com/24238837/204212480-68b18dc0-d312-42de-b810-57e2e2b1200f.png)
 
-Section 2 Code Descpription
- A describing how code is structured and the state of how it works. Give a describption for each filename listed. 
+
 
 
 Section 3 Testing:
