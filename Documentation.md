@@ -16,8 +16,9 @@ _screenshot 1.2 = directory view of directory after unzipping downloaded code._
 
 3. Launch the project in Android Studio from the main folder which consists of build.gradle file. This project is built based on project of [tflite-object-detection-android](https://developers.google.com/codelabs/tflite-object-detection-android#7).
 
-| ![image](https://user-images.githubusercontent.com/24238837/204208734-c5957f10-ab76-4ed1-b2da-f77836341af2.png) |
-| _screenshot 1.3 = Android Studio running project._ |
+|![image](https://user-images.githubusercontent.com/24238837/204208734-c5957f10-ab76-4ed1-b2da-f77836341af2.png)|
+|:--:|
+|_screenshot 1.3 = Android Studio running project._|
 
 4. Connect android phone and execute on the android device.
 
