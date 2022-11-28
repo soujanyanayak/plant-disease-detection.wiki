@@ -6,13 +6,16 @@ Salini Ivaturi -
 ## Section 1 Execution Instructions: 
 1. Github Repository with android application code
 
-![image](https://user-images.githubusercontent.com/24238837/204213537-22356298-be57-4790-be3e-f38301072b95.png)
+|![image](https://user-images.githubusercontent.com/24238837/204213537-22356298-be57-4790-be3e-f38301072b95.png)|
+|:--:|
+|_screenshot 1.1 = directory view of github repo._|
 
 
 2. Clone the repository from development branch or download the files from https://github.com/soujanyanayak/plant-disease-detection
 
-![image](https://user-images.githubusercontent.com/24238837/204208467-58434e48-1f42-486b-9bcc-fed3f20ecc2f.png)
-_screenshot 1.2 = directory view of directory after unzipping downloaded code._
+|![image](https://user-images.githubusercontent.com/24238837/204208467-58434e48-1f42-486b-9bcc-fed3f20ecc2f.png)|
+|:--:|
+|_screenshot 1.2 = directory view of directory after unzipping downloaded code._|
 
 3. Launch the project in Android Studio from the main folder which consists of build.gradle file. This project is built based on project of [tflite-object-detection-android](https://developers.google.com/codelabs/tflite-object-detection-android#7).
 
@@ -22,8 +25,9 @@ _screenshot 1.2 = directory view of directory after unzipping downloaded code._
 
 4. Connect android phone and execute on the android device.
 
-![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)
-_screenshot 1.4 = Android Studio running the application on android._
+|![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)|
+|:--:|
+|_screenshot 1.4 = Android Studio running the application on android._|
 
 ## Section 2 Code Description
 1. app/src/main/AndroidManifest.xml - configure the required permissions
@@ -33,28 +37,34 @@ _screenshot 1.4 = Android Studio running the application on android._
 getCapturedImage() - Captures the image from the camera
 runObjectDetection() - Process image via two object detectors i.e. one detector returns results for disease and another for leaf_results.
 drawDetectionResult() - Draws bounding box on the image. Additionally it also calculates total area of leaf bounding boxes and diseases.
-![image](https://user-images.githubusercontent.com/24238837/204212480-68b18dc0-d312-42de-b810-57e2e2b1200f.png)
+
+|![image](https://user-images.githubusercontent.com/24238837/204212480-68b18dc0-d312-42de-b810-57e2e2b1200f.png)|
+|:--:|
 
 ## Section 3 Testing:
 
 3.1: Starting application
 
-![image](https://user-images.githubusercontent.com/24238837/204354409-2760dd0a-0df5-4ee9-9f0f-232b36c0118e.png)
-_screenshot 3.1a= Icon of Easy Farming Android app_
+|![image](https://user-images.githubusercontent.com/24238837/204354409-2760dd0a-0df5-4ee9-9f0f-232b36c0118e.png)|
+|:--:|
+|_screenshot 3.1a= Icon of Easy Farming Android app_|
 
-![image](https://user-images.githubusercontent.com/24238837/204354736-f890bdda-bb63-4add-a09c-dc155f8bf25d.png)
-_screenshot 3.1b= Initial screen of android app_
+|![image](https://user-images.githubusercontent.com/24238837/204354736-f890bdda-bb63-4add-a09c-dc155f8bf25d.png)|
+|:--:|
+|_screenshot 3.1b= Initial screen of android app_|
 
 3.2: In the home screen, user can click on take photo to capture image that needs to be processed.
 
-![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)
-_screenshot 3.2a = Click on Take Photo_
+|![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)|
+|:--:|
+|_screenshot 3.2a = Click on Take Photo_|
 
 
 screenshot 3.2b = screen shot of active image in your application you are going to process
 
-![image](https://user-images.githubusercontent.com/24238837/204355664-a2932214-f308-4426-895b-ca706bee1eed.png)
-_screenshot 3.2b = screen shot of showing results of running your program. _
+|![image](https://user-images.githubusercontent.com/24238837/204355664-a2932214-f308-4426-895b-ca706bee1eed.png)|
+|:--:|
+|_screenshot 3.2b = screen shot of showing results of running your program._|
 
 FIGURE HERE
 screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
