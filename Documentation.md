@@ -43,7 +43,7 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 
 ## Section 3 Testing:
 
-3.1: Starting application
+### 3.1: Starting application
 
 |![image](https://user-images.githubusercontent.com/24238837/204354409-2760dd0a-0df5-4ee9-9f0f-232b36c0118e.png)|
 |:--:|
@@ -53,7 +53,7 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 |:--:|
 |_screenshot 3.1b= Initial screen of android app_|
 
-3.2: In the home screen, user can click on take photo to capture image that needs to be processed.
+### 3.2: In the home screen, user can click on take photo to capture image that needs to be processed.
 
 |![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)|
 |:--:|
