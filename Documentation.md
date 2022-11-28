@@ -22,8 +22,7 @@ _screenshot 1.3 = Android Studio running project._
 4. Connect android phone and execute on the android device.
 
 <img src="https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png" width="100">
-![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png = 100x100)
-screenshot 1.4 = Android Studio running the application on android.
+_screenshot 1.4 = Android Studio running the application on android._
 
 ## Section 2 Code Description
 1. app/src/main/AndroidManifest.xml - configure the required permissions
