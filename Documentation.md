@@ -1,1 +1,52 @@
-Welcome to the plant-disease-detection wiki!
+
+Soujanya Ravindra Nayak - snayak@horizon.csueastbay.edu
+Salini Ivaturi - 
+
+
+Section 1 Execution Instructions: 
+
+1. Clone the repository from development branch https://github.com/soujanyanayak/plant-disease-detection/tree/development or download the files.
+![image](https://user-images.githubusercontent.com/24238837/204208467-58434e48-1f42-486b-9bcc-fed3f20ecc2f.png)
+
+2. Launch the project in Android Studio from the main folder which consists of build.gradle file.
+3. Connect android phone and execute on the android device.
+
+FIGURE HERE
+screenshot 1.2 = directory view of "temp" directory you unzipped file to showing the unziped files and directory structures.
+
+
+FIGURE HERE
+screenshot 1.3 = Eclipse running where you have opened up project file in "temp" directory.
+
+FIGURE HERE
+screenshot 1.4 = Eclipse running the application - show screenshot of it running. If I must do something beyond simply hitting the "run" button, you need to give screenshots and step by step instructions. 
+
+
+Section 2 Code Descpription
+ A describing how code is structured and the state of how it works. Give a describption for each filename listed. 
+
+
+Section 3 Testing:
+ here you give screen shots of you running the various stages of the program as detailed here: 
+
+section 3.1: starting application
+
+
+FIGURE HERE
+screenshot 3.1a= showing icon and resulting starting GUI.
+FIGURE HERE
+screenshot 3.1b= the image being viewed in your application that was just loaded.
+
+section 3.2: use-step 1    you need to discuss your results….discuss the steps involved in using the Android application including how the image or images are taken using the Android camera and the results.
+FIGURE HERE
+screenshot 3.2a = screen shot of active image in your application you are going to process
+
+FIGURE HERE
+screenshot 3.2b = screen shot of showing results of running your program. 
+
+FIGURE HERE
+screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
+
+
+Section 4 Comments 
+Optional any comments you have regarding your code (necessary if you code is not working, you need to tell me in detail what the problem is or what is missing)
