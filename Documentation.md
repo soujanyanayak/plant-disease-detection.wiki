@@ -35,25 +35,27 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 ![image](https://user-images.githubusercontent.com/24238837/204212480-68b18dc0-d312-42de-b810-57e2e2b1200f.png)
 
 ## Section 3 Testing:
- here you give screen shots of you running the various stages of the program as detailed here: 
 
-section 3.1: starting application
+3.1: Starting application
+
+![image](https://user-images.githubusercontent.com/24238837/204354409-2760dd0a-0df5-4ee9-9f0f-232b36c0118e.png)
+_screenshot 3.1a= Icon of Easy Farming Android app_
+
+![image](https://user-images.githubusercontent.com/24238837/204354736-f890bdda-bb63-4add-a09c-dc155f8bf25d.png)
+_screenshot 3.1b= Initial screen of android app_
+
+3.2: In the home screen, user can click on take photo to capture image that needs to be processed.
+
+![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)
+_screenshot 3.2a = Click on Take Photo_
 
 
-FIGURE HERE
-screenshot 3.1a= showing icon and resulting starting GUI.
-FIGURE HERE
-screenshot 3.1b= the image being viewed in your application that was just loaded.
+screenshot 3.2b = screen shot of active image in your application you are going to process
 
-section 3.2: use-step 1    you need to discuss your results….discuss the steps involved in using the Android application including how the image or images are taken using the Android camera and the results.
-FIGURE HERE
-screenshot 3.2a = screen shot of active image in your application you are going to process
-
-FIGURE HERE
-screenshot 3.2b = screen shot of showing results of running your program. 
+![image](https://user-images.githubusercontent.com/24238837/204355664-a2932214-f308-4426-895b-ca706bee1eed.png)
+_screenshot 3.2b = screen shot of showing results of running your program. _
 
 FIGURE HERE
 screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
-
 
 ## Section 4 Comments:
