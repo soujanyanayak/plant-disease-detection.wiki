@@ -8,7 +8,7 @@ Section 1 Execution Instructions:
 1. Clone the repository from development branch https://github.com/soujanyanayak/plant-disease-detection/tree/development or download the files.
 ![image](https://user-images.githubusercontent.com/24238837/204208467-58434e48-1f42-486b-9bcc-fed3f20ecc2f.png)
 
-2. Launch the project in Android Studio from the main folder which consists of build.gradle file.
+2. Launch the project in Android Studio from the main folder which consists of build.gradle file. This project is built based on project of [tflite-object-detection-android](https://developers.google.com/codelabs/tflite-object-detection-android#7).
 ![image](https://user-images.githubusercontent.com/24238837/204208734-c5957f10-ab76-4ed1-b2da-f77836341af2.png)
 
 3. Connect android phone and execute on the android device.
