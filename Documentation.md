@@ -1,7 +1,6 @@
 
 Soujanya Ravindra Nayak - snayak@horizon.csueastbay.edu
-
-Salini Ivaturi - 
+Lakshmi Salini Ivaturi - [livaturi@horizon.csueastbay.edu](mailto:livaturi@horizon.csueastbay.edu)
 
 
 ## Section 1. Execution Instructions: 
