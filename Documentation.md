@@ -60,11 +60,11 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 |:--:|
 |_screenshot 3.2a. Click on Take Photo_|
 
-|![image](https://user-images.githubusercontent.com/24238837/204441272-383a2c10-5efb-44a0-a628-99ad2efc35c1.png)
+|<img src="https://user-images.githubusercontent.com/24238837/204441272-383a2c10-5efb-44a0-a628-99ad2efc35c1.png" width= "400">|
 |:--:|
 |screenshot 3.2b. screen shot of active image in your application you are going to process|
 
-|<img src="https://user-images.githubusercontent.com/24238837/204355664-a2932214-f308-4426-895b-ca706bee1eed.png" width="200">|
+|<img src="https://user-images.githubusercontent.com/24238837/204355664-a2932214-f308-4426-895b-ca706bee1eed.png" width="400">|
 |:--:|
 |_screenshot 3.2c. screen shot of showing results of running your program._|
 
