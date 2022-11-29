@@ -3,7 +3,7 @@ Soujanya Ravindra Nayak - snayak@horizon.csueastbay.edu
 Salini Ivaturi - 
 
 
-## Section 1 Execution Instructions: 
+## Section 1. Execution Instructions: 
 1. Github Repository with android application code
 
 |![image](https://user-images.githubusercontent.com/24238837/204213537-22356298-be57-4790-be3e-f38301072b95.png)|
@@ -29,7 +29,7 @@ Salini Ivaturi -
 |:--:|
 |_screenshot 1.4 = Android Studio running the application on android._|
 
-## Section 2 Code Description
+## Section 2. Code Description
 1. app/src/main/AndroidManifest.xml - configure the required permissions
 2. app/src/main/Assets - tflite models are stored here. There are multiple tfilte models, saved after training for various epochs.
 4. app/src/main/res/layout/activity_main.xml - User interface code of the android application is developed here
@@ -41,7 +41,7 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 |![image](https://user-images.githubusercontent.com/24238837/204212480-68b18dc0-d312-42de-b810-57e2e2b1200f.png)|
 |:--:|
 
-## Section 3 Testing:
+## Section 3. Testing:
 
 ### 3.1: Starting application
 
@@ -69,7 +69,10 @@ screenshot 3.2b = screen shot of active image in your application you are going 
 FIGURE HERE
 screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
 
-## Section 4 Comments:
+## Section 4. Comments:
 Based on testing we performed we noticed 7 out of 10 images were rightly detected with disease but among those, the class of blight disease was more accurate than the other disease class like bacterial spot, yellow virus & mosaic virus.
 This could be due to limited data set that was available to us. Most of the data available contained unrealistic scenarios single leaves plucked and placed on blank backgrounds. Such images were eliminated to keep only realistic images for training. this reduced the data size largely.
 Additionally we don't know the authenticity of the dataset as some of the diseases like blight and bacterial spot can look very much alike and can cheat human eye. This is where our model can fails sometimes to detect bacterial spot.
+
+## Section 5. Youtube video:
+
