@@ -70,3 +70,6 @@ FIGURE HERE
 screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
 
 ## Section 4 Comments:
+Based on testing we performed we noticed 7 out of 10 images were rightly detected with disease but among those, the class of blight disease was more accurate than the other disease class like bacterial spot, yellow virus & mosaic virus.
+This could be due to limited data set that was available to us. Most of the data available contained unrealistic scenarios single leaves plucked and placed on blank backgrounds. Such images were eliminated to keep only realistic images for training. this reduced the data size largely.
+Additionally we don't know the authenticity of the dataset as some of the diseases like blight and bacterial spot can look very much alike and can cheat human eye. This is where our model can fails sometimes to detect bacterial spot.
