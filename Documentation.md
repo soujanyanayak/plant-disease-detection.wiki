@@ -9,26 +9,26 @@ Salini Ivaturi -
 
 |![image](https://user-images.githubusercontent.com/24238837/204213537-22356298-be57-4790-be3e-f38301072b95.png)|
 |:--:|
-|_screenshot 1.1 = directory view of github repo._|
+|_screenshot 1.1. directory view of github repo._|
 
 
 2. Clone the repository from development branch or download the files from https://github.com/soujanyanayak/plant-disease-detection
 
 |![image](https://user-images.githubusercontent.com/24238837/204208467-58434e48-1f42-486b-9bcc-fed3f20ecc2f.png)|
 |:--:|
-|_screenshot 1.2 = directory view of directory after unzipping downloaded code._|
+|_screenshot 1.2. directory view of directory after unzipping downloaded code._|
 
 3. Launch the project in Android Studio from the main folder which consists of build.gradle file. This project is built based on project of [tflite-object-detection-android](https://developers.google.com/codelabs/tflite-object-detection-android#7).
 
 |![image](https://user-images.githubusercontent.com/24238837/204208734-c5957f10-ab76-4ed1-b2da-f77836341af2.png)|
 |:--:|
-|_screenshot 1.3 = Android Studio running project._|
+|_screenshot 1.3. Android Studio running project._|
 
 4. Connect android phone and execute on the android device.
 
 |![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)|
 |:--:|
-|_screenshot 1.4 = Android Studio running the application on android._|
+|_screenshot 1.4. Android Studio running the application on android._|
 
 ## Section 2. Code Description
 1. app/src/main/AndroidManifest.xml - configure the required permissions
@@ -48,27 +48,25 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 
 |![image](https://user-images.githubusercontent.com/24238837/204354409-2760dd0a-0df5-4ee9-9f0f-232b36c0118e.png)|
 |:--:|
-|_screenshot 3.1a= Icon of Easy Farming Android app_|
+|_screenshot 3.1a. Icon of Easy Farming Android app_|
 
 |![image](https://user-images.githubusercontent.com/24238837/204354736-f890bdda-bb63-4add-a09c-dc155f8bf25d.png)|
 |:--:|
-|_screenshot 3.1b= Initial screen of android app_|
+|_screenshot 3.1b. Initial screen of android app_|
 
 ### 3.2: In the home screen, user can click on take photo to capture image that needs to be processed.
 
 |![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)|
 |:--:|
-|_screenshot 3.2a = Click on Take Photo_|
+|_screenshot 3.2a. Click on Take Photo_|
 
-
-screenshot 3.2b = screen shot of active image in your application you are going to process
+|![image](https://user-images.githubusercontent.com/24238837/204441272-383a2c10-5efb-44a0-a628-99ad2efc35c1.png)
+|:--:|
+|screenshot 3.2b. screen shot of active image in your application you are going to process|
 
 |![image](https://user-images.githubusercontent.com/24238837/204355664-a2932214-f308-4426-895b-ca706bee1eed.png)|
 |:--:|
-|_screenshot 3.2b = screen shot of showing results of running your program._|
-
-FIGURE HERE
-screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
+|_screenshot 3.2c. screen shot of showing results of running your program._|
 
 ## Section 4. Comments:
 Based on testing we performed we noticed 7 out of 10 images were rightly detected with disease but among those, the class of blight disease was more accurate than the other disease class like bacterial spot, yellow virus & mosaic virus.
