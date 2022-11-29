@@ -74,4 +74,4 @@ This could be due to limited data set that was available to us. Most of the data
 Additionally we don't know the authenticity of the dataset as some of the diseases like blight and bacterial spot can look very much alike and can cheat human eye. This is where our model can fails sometimes to detect bacterial spot.
 
 ## Section 5. Youtube video:
-
+[Demo](https://youtu.be/-Lvvb8iZxMc)
