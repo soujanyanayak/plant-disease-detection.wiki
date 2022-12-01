@@ -54,7 +54,7 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 |:--:|
 |_screenshot 3.1b. Initial screen of android app_|
 
-### 3.2: In the home screen, user can click on take photo to capture image that needs to be processed.
+### 3.2: In the home screen, user can select a pre existing sample image or click on take photo to capture image that needs to be processed.
 
 |![image](https://user-images.githubusercontent.com/24238837/204352205-878c904b-1712-4353-a69d-62557d9fa2be.png)|
 |:--:|
@@ -69,8 +69,14 @@ drawDetectionResult() - Draws bounding box on the image. Additionally it also ca
 |_screenshot 3.2c. screen shot of showing results of running your program._|
 
 ## Section 4. Comments:
-Based on testing we performed we noticed 7 out of 10 images were rightly detected with disease but among those, the class of blight disease was more accurate than the other disease class like bacterial spot, yellow virus & mosaic virus.
+We were able to implement Leaf detection and Disease detection. As second part of the project we are to detect the percentage of disease in the image. 
+
+To detect percentage of infection, we took total of area of bounding box of disease and divided by all areas of bounding box of leaf. But we were supposed to find intersection of two bounding box to detect the percentage. We didn't do intersection as few leaves wouldn't have disease and each leaf would get a different percentage of infection. So we think it is same to take sum of areas of diseases divided by area of leaves same as taking intersection of bounding box of leaf and disease for each leaf and adding it.
+
+Based on testing we performed we noticed 7 out of 10 images were rightly detected with disease and in all images model was able to detect leaves ie. 10 out of 10, but among those, the class of blight disease was more accurate than the other disease class like bacterial spot, yellow virus & mosaic virus.
+
 This could be due to limited data set that was available to us. Most of the data available contained unrealistic scenarios single leaves plucked and placed on blank backgrounds. Such images were eliminated to keep only realistic images for training. this reduced the data size largely.
+
 Additionally we don't know the authenticity of the dataset as some of the diseases like blight and bacterial spot can look very much alike and can cheat human eye. This is where our model can fails sometimes to detect bacterial spot.
 
 ## Section 5. Youtube video:
